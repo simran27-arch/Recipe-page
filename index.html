@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Page</title>
+  <style>
+    body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f3e5d8;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 40px 15px;
+}
+
+.card {
+  background: white;
+  max-width: 700px;
+  border-radius: 16px;
+  padding: 25px;
+  
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+h1 {
+  margin-top: 20px;
+  font-size: 28px;
+}
+
+.desc {
+  color: #555;
+}
+
+.prep {
+  
+  background: #f8eaf2;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+h3{
+  color: #7b3f00;
+}
+h2 {
+  margin-top: 20px;
+  color: #7b3f00;
+}
+
+ul, ol {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+/* 📱 Small devices (phones) */
+@media (max-width: 480px) {
+  .card {
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  .desc {
+    font-size: 14px;
+  }
+}
+/* 📲 Tablets */
+@media (min-width: 481px) and (max-width: 768px) {
+  .card {
+    max-width: 600px;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="card">
+
+      <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141" alt="Omelette">
+
+      <h1>Simple Omelette Recipe</h1>
+      <p class="desc">
+        An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked to perfection.
+      </p>
+
+      <div class="prep">
+        <h3>Preparation time</h3>
+        <ul>
+          <li><b>Total:</b> Approximately 10 minutes</li>
+          <li><b>Preparation:</b> 5 minutes</li>
+          <li><b>Cooking:</b> 5 minutes</li>
+        </ul>
+      </div>
+
+      <h2>Ingredients</h2>
+      <ul>
+        <li>2-3 large eggs</li>
+        <li>Salt, to taste</li>
+        <li>Pepper, to taste</li>
+        <li>1 tbsp butter</li>
+      </ul>
+
+      <h2>Instructions</h2>
+      <ol>
+        <li>Beat the eggs with salt and pepper.</li>
+        <li>Heat the pan and add butter.</li>
+        <li>Pour eggs and cook evenly.</li>
+        <li>Fold and serve hot.</li>
+      </ol>
+
+    </div>
+  </div>
+
+</body>
+</html>
